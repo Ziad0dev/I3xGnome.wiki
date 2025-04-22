@@ -7,7 +7,7 @@ This guide provides instructions on how to install, uninstall, and manage the i3
 To install i3-gnome-fork with default settings (installing to `/usr`), simply run:
 
 ```bash
-sudo make install
+make install
 ```
 
 You might need root privileges (e.g., use `sudo make install`).
@@ -17,7 +17,7 @@ You might need root privileges (e.g., use `sudo make install`).
 To remove the installed files:
 
 ```bash
-sudo make uninstall
+make uninstall
 ```
 
 Again, you might need root privileges (`sudo make uninstall`).
